@@ -2,6 +2,25 @@
 
 A collection of my academic, technical, and professional learning certificates.
 
+# MERN Stack Internship — Zeetron Networks Pvt. Ltd.
+
+Completed an internship program as a **MERN Stack Intern** with **Zeetron Networks Pvt. Ltd.** from **15 May 2026 to 29 June 2026**.
+
+## Certificate Details
+- **Intern:** Varun[cite: 1]
+- **Organization:** Zeetron Networks Pvt. Ltd.[cite: 1]
+- **Role:** MERN Stack Intern[cite: 1]
+- **Duration:** 15 May 2026 – 29 June 2026[cite: 1]
+- **Certificate Number:** `ZEETRON/APPT/25-26/0688` *(please double-check the last digits on the original copy)*[cite: 1]
+
+## Tech Stack Covered
+- **Frontend:** HTML, CSS, JavaScript, React JS[cite: 1]
+- **Backend & Database:** Node JS, Express JS, MongoDB[cite: 1]
+
+## Highlights & Work
+- Built and practiced full-stack web development concepts using the MERN stack[cite: 1].
+- Worked across UI structuring, styling, client-side scripting, server-side APIs, and database operations[cite: 1].
+- *(Add your specific mini-projects, GitHub repo links, or key learnings here)*
 ## 1. Generative AI & Machine Learning Workshop
 
 **Organized by:** Arya College of Engineering & I.T., Kukas, Jaipur  
