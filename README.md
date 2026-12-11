@@ -1,3 +1,79 @@
+# Certificates & Achievements
+
+A collection of my academic, technical, and professional learning certificates.
+
+## 1. Generative AI & Machine Learning Workshop
+
+**Organized by:** Arya College of Engineering & I.T., Kukas, Jaipur  
+**Date:** 19 October 2024  
+**Department:** Artificial Intelligence & Data Science (AI&DS)  
+**Achievement:** Certificate of Participation
+
+Participated in a workshop focused on Generative AI and Machine Learning, organized by Arya College of Engineering & I.T. in association with the Cipher Coding Club.
+
+<p align="center">
+  <img src="certificates/generative-ai-ml-workshop.png" alt="Generative AI and ML Workshop Certificate" width="800">
+</p>
+
+---
+
+## 2. Game Programming with Unity Internship
+
+**Organization:** TechForce Academy, Australia  
+**Institute:** Arya College of Engineering and I.T., Jaipur  
+**Duration:** 18 June 2025 – 13 August 2025  
+**Issue Date:** 15 August 2025  
+**Achievement:** Certificate of Completion
+
+Successfully completed an internship in Game Programming with Unity.
+
+<p align="center">
+  <img src="certificates/unity-game-programming-internship.png" alt="Game Programming with Unity Internship Certificate" width="800">
+</p>
+
+---
+
+## 3. Deloitte – Data Analytics Job Simulation
+
+**Platform:** Forage  
+**Completion Date:** 18 July 2025  
+**Period:** June 2025 – July 2025  
+**Achievement:** Certificate of Completion
+
+Completed practical tasks in:
+- Data Analysis
+- Forensic Technology
+
+<p align="center">
+  <img src="certificates/deloitte-data-analytics-job-simulation.png" alt="Deloitte Data Analytics Job Simulation Certificate" width="800">
+</p>
+
+---
+
+## 4. TCS iON Career Edge – Young Professional
+
+**Organization:** Tata Consultancy Services (TCS iON)  
+**Duration:** 16 June 2025 – 16 July 2025  
+**Achievement:** Certificate of Achievement
+
+Completed the Career Edge – Young Professional course covering:
+- Communication and Presentation Skills
+- Soft Skills and Career Guidance
+- Resume Writing
+- Group Discussion and Interview Skills
+- Business and Telephone Etiquette
+- Effective Email Writing
+- Accounting Fundamentals
+- IT Foundational Skills
+- Overview of Artificial Intelligence
+
+<p align="center">
+  <img src="certificates/tcs-ion-career-edge-young-professional.png" alt="TCS iON Career Edge Young Professional Certificate" width="800">
+</p>
+
+---
+
+*This repository is maintained as a record of my learning, training, and participation achievements.*
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/godse11) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/Myself_varun01) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun-kumar-828178288) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@sigma11899) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:varunrewari11@gmail.com) 
