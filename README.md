@@ -2,7 +2,7 @@
 
 A collection of my academic, technical, and professional learning certificates.
 
-# MERN Stack Internship — Zeetron Networks Pvt. Ltd.
+## 1. MERN Stack Internship — Zeetron Networks Pvt. Ltd.
 
 Completed an internship program as a **MERN Stack Intern** with **Zeetron Networks Pvt. Ltd.** from **15 May 2026 to 29 June 2026**.
 
@@ -21,7 +21,7 @@ Completed an internship program as a **MERN Stack Intern** with **Zeetron Networ
 - Built and practiced full-stack web development concepts using the MERN stack[cite: 1].
 - Worked across UI structuring, styling, client-side scripting, server-side APIs, and database operations[cite: 1].
 - *(Add your specific mini-projects, GitHub repo links, or key learnings here)*
-## 1. Generative AI & Machine Learning Workshop
+## 2. Generative AI & Machine Learning Workshop
 
 **Organized by:** Arya College of Engineering & I.T., Kukas, Jaipur  
 **Date:** 19 October 2024  
@@ -33,7 +33,7 @@ Participated in a workshop focused on Generative AI and Machine Learning, organi
 
 ---
 
-## 2. Game Programming with Unity Internship
+## 3. Game Programming with Unity Internship
 
 **Organization:** TechForce Academy, Australia  
 **Institute:** Arya College of Engineering and I.T., Jaipur  
@@ -46,7 +46,7 @@ Successfully completed an internship in Game Programming with Unity.
 
 ---
 
-## 3. Deloitte – Data Analytics Job Simulation
+## 4. Deloitte – Data Analytics Job Simulation
 
 **Platform:** Forage  
 **Completion Date:** 18 July 2025  
@@ -61,7 +61,7 @@ Completed practical tasks in:
 
 ---
 
-## 4. TCS iON Career Edge – Young Professional
+## 5. TCS iON Career Edge – Young Professional
 
 **Organization:** Tata Consultancy Services (TCS iON)  
 **Duration:** 16 June 2025 – 16 July 2025  
