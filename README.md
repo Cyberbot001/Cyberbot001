@@ -78,6 +78,18 @@ Completed the Career Edge – Young Professional course covering:
 - IT Foundational Skills
 - Overview of Artificial Intelligence
 
+  ## 6.  🏢 MERN Stack Intern — Zeetron Networks Pvt. Ltd.
+- **Duration:** 15 May 2026 – 29 June 2026
+- **Tech Stack:** HTML, CSS, JavaScript, React JS, Node JS, Express JS, MongoDB
+- **Certificate ID:** `ZEETRON/APPT/25-26/0688` *(verify final digits from original)*
+
+---
+
+### 📜 Full Stack Web Development (MERN) — Grras Solutions Pvt. Ltd.
+- **Type:** Certificate of Training *(Completed with Distinction)*
+- **Issued:** 19 August 2026
+- **Credential ID:** `10a99d9319074`
+
 
 ---
 
