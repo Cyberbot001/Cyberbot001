@@ -11,9 +11,6 @@ A collection of my academic, technical, and professional learning certificates.
 
 Participated in a workshop focused on Generative AI and Machine Learning, organized by Arya College of Engineering & I.T. in association with the Cipher Coding Club.
 
-<p align="center">
-  <img src="certificates/generative-ai-ml-workshop.png" alt="Generative AI and ML Workshop Certificate" width="800">
-</p>
 
 ---
 
@@ -27,9 +24,6 @@ Participated in a workshop focused on Generative AI and Machine Learning, organi
 
 Successfully completed an internship in Game Programming with Unity.
 
-<p align="center">
-  <img src="certificates/unity-game-programming-internship.png" alt="Game Programming with Unity Internship Certificate" width="800">
-</p>
 
 ---
 
@@ -44,9 +38,7 @@ Completed practical tasks in:
 - Data Analysis
 - Forensic Technology
 
-<p align="center">
-  <img src="certificates/deloitte-data-analytics-job-simulation.png" alt="Deloitte Data Analytics Job Simulation Certificate" width="800">
-</p>
+
 
 ---
 
@@ -67,9 +59,6 @@ Completed the Career Edge – Young Professional course covering:
 - IT Foundational Skills
 - Overview of Artificial Intelligence
 
-<p align="center">
-  <img src="certificates/tcs-ion-career-edge-young-professional.png" alt="TCS iON Career Edge Young Professional Certificate" width="800">
-</p>
 
 ---
 
